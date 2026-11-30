@@ -37,7 +37,7 @@ PYTHONPATH=scripts uv run python -m adapters.volve.faults path/to/Volve_Geophysi
 uv run python scripts/synthetic.py                                                  # data/synthetic
 uv run python scripts/structure.py                                                  # fault attributes (and closures.json)
 uv run python scripts/context.py path/to/Wildcat/data path/to/Relief               # location-map base
-uv run pytest
+uv run python -m pytest
 uv run python scripts/stage.py && python -m http.server -d _site 8000               # preview the site
 ```
 
